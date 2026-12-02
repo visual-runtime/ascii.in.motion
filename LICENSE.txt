@@ -1,0 +1,27 @@
+ascii.in.motion
+Copyright (c) 2026 visual-runtime. All rights reserved.
+
+This applies to everything in this repository: the code, the text, and any
+images or videos.
+
+The code is here so you can read it and run it yourself. That's it.
+
+You can:
+  - download it and run it on your own machine
+  - read it to see how it works
+  - change it for your own private use
+
+You can't:
+  - post, share or publish the code, or anything it renders (videos, images,
+    stills), anywhere public. That includes social media, in original or
+    modified form
+  - use it for any commercial or professional work: client jobs, ads,
+    products, monetised content, anything paid
+  - redistribute it, re-upload it, or put it in another project
+  - pass it off as your own, or remove this notice
+
+No other rights are given. If you want to do something that isn't listed
+under "You can", ask first: @ascii.in.motion on Instagram.
+
+This comes without any promise that it works or is fit for anything. Use it
+at your own risk.

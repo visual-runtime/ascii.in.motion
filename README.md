@@ -1,0 +1,35 @@
+# ascii.in.motion
+
+Animations made out of text characters. This is the code behind the videos on
+[@ascii.in.motion](https://instagram.com/ascii.in.motion).
+
+Each piece is one python file in its own folder. Click a preview to go to it.
+
+## pieces
+
+### [lighthouse](lighthouse/)
+
+[<img src="lighthouse/preview.gif" width="340" alt="lighthouse">](lighthouse/)
+
+A lighthouse at night. The lamp turns, and at some point the beam lands on a
+boat that was sitting there in the dark the whole time.
+
+more coming.
+
+## running one
+
+You need python 3.10 or newer.
+
+```
+pip install -r requirements.txt
+cd lighthouse
+python lighthouse.py
+```
+
+That writes an mp4 next to the script. It renders every frame from scratch so
+it's slow, a few minutes on my machine. Each folder has its own notes.
+
+## license
+
+Personal use only. Please don't repost the code or the videos it makes, and
+don't use it for anything commercial. Full terms in [LICENSE.txt](LICENSE.txt).
