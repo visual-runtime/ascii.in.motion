@@ -1,6 +1,6 @@
 # ascii.in.motion
 
-Animations made out of text characters. This is the code behind the videos on
+Animations made out of text characters (and dots, sometimes). This is the code behind the videos on
 [@ascii.in.motion](https://instagram.com/ascii.in.motion).
 
 Each piece is one python file in its own folder. Click a preview to go to it.
@@ -13,6 +13,13 @@ Each piece is one python file in its own folder. Click a preview to go to it.
 
 A lighthouse at night. The lamp turns, and at some point the beam lands on a
 boat that was sitting there in the dark the whole time.
+
+### [train](train/)
+
+[<img src="train/preview.gif" width="340" alt="train">](train/)
+
+A train window at sunset, all dots. Fields and lights rushing past, a pole every
+few seconds, camera in hand.
 
 more coming.
 
