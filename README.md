@@ -29,6 +29,13 @@ The Dark Side of the Moon cover in letters. The camera rides the white beam
 into the glass and comes out with the colours, then the light gets whipped
 like a rope.
 
+### [cat](cat/)
+
+[<img src="cat/preview.gif" width="340" alt="cat">](cat/)
+
+A cat at the window on christmas eve, watching the snow and the tree down in
+the square.
+
 more coming.
 
 ## running one
