@@ -21,6 +21,14 @@ boat that was sitting there in the dark the whole time.
 A train window at sunset, all dots. Fields and lights rushing past, a pole every
 few seconds, camera in hand.
 
+### [prism](prism/)
+
+[<img src="prism/preview.gif" width="340" alt="prism">](prism/)
+
+The Dark Side of the Moon cover in letters. The camera rides the white beam
+into the glass and comes out with the colours, then the light gets whipped
+like a rope.
+
 more coming.
 
 ## running one
